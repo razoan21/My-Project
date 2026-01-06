@@ -4,8 +4,138 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RANA</title>
-</head>
-<body>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Stack+Sans+Headline:wght@200..700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="style/prot.css">
+      <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+     
+
+     font-open-sens {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  
+}
+header{
     
+     padding: top 50px;
+    
+ background-color: rgb(240, 231, 225);
+ background: url(../images/developer.png), url(../images/header_bg.png), rgb(240, 231, 225);
+ background-repeat: no-repeat;
+ background-position: top left, bottom right;
+}
+nav{
+   width: 71%;
+max-width: 1600px;
+
+margin: 0px auto;
+ display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+.logo h2{
+     font-size: 45px;
+     font-weight: 900;
+
+
+}
+.color{
+
+  color: brown;
+}
+nav .menu{
+    display: flex;
+    list-style-type: none;
+    gap: 51px;
+    align-items: center;
+
+}
+nav .menu a{
+      font-size:20px ;
+      color: aquamarine;
+      text-decoration: none;
+      
+}
+.btn{
+  background-color: chocolate;
+  border: none;
+  padding: 18px 25px;
+  border-radius: 5px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+#banner{
+   
+    margin: 47px 38px 0 230px;
+    display: flex;
+    justify-content: space-between;
+
+}
+#banner .banner-content h2{
+     font-size: 45px;
+     font-weight: 600px;
+     color: #aa2a2a;
+     margin-bottom: 5px;
+}
+#banner .banner-content h1{
+   font-size: 85px;
+   font-weight: bold;
+   color: blueviolet;
+  margin-bottom: 20px;
+}
+#banner .banner-content p{
+  font-size: 18px;
+  color: rgb(11, 10, 29);
+  margin-bottom: 30px;
+}
+#banner .banner-image img{
+  max-width: 585px;
+  vertical-align: middle;
+}
+     
+
+
+      </style>
+<body class="font-optical-sizing">
+
+    <header>
+       <nav>
+        <div class="logo">
+         <h2>Ma<span class="color">r</span>y</h2>
+
+        </div>
+         <ul class="menu">
+           <li><a href="">prot</a></li>
+           <li><a href="">home</a></li>
+           <li><button class="btn">her me</button></li>
+
+
+         </ul>
+
+
+       </nav>
+       <section id="banner">
+        <div class="banner-content">
+          <h2>Hi, Im</h2>
+          <h1>Merry Hady</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus, quis.</p>
+          <div>
+            <button class="btn">Download Cv</button>
+            <button class="btn">Contact</button>
+          </div>
+        </div>
+        <div class="banner-image"></div>
+        <img src="images/hardy.png">
+       </section>
+
+
+    </header>
 </body>
 </html>
